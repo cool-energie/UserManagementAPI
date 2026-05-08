@@ -1,0 +1,28 @@
+###
+GET http://localhost:5001/api/users
+
+###
+POST http://localhost:5001/api/users
+Content-Type: application/json
+
+{
+    "Username": "john_doe",
+    "Email": "john.doe@example.com",
+    "PasswordHash": "hashed_password"
+}
+
+###
+PUT http://localhost:5001/api/users/1
+Content-Type: application/json
+
+{
+    "Username": "john_doe 3",
+    "Email": "john.doe@example.com",
+    "PasswordHash": "hashed_password"
+}
+
+###
+DELETE  http://localhost:5001/api/users/1
+
+###
+GET http://localhost:5001/api/test-error
